@@ -1,0 +1,2 @@
+# Mewosy
+Yapay zeka
