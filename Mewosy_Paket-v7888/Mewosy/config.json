@@ -1,0 +1,17 @@
+{
+  "saglayici": "gemini",
+  "anahtar": "",
+  "modeller": {
+    "chat": "gemini-2.5-flash",
+    "vision": "gemini-2.5-flash",
+    "stt": "whisper-large-v3-turbo"
+  },
+  "ses": {
+    "motor": "edge-tts",
+    "edge_voice": "tr-TR-EmelNeural",
+    "komut": ""
+  },
+  "bedrock_rss": "https://www.minecraft.net/en-us/feeds/community-content/rss",
+  "kamera_index": 0,
+  "otomatik_eklenti_onayi": true
+}
